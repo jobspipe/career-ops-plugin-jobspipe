@@ -5,7 +5,7 @@ A community plugin for [career-ops](https://github.com/career-ops-hq/career-ops)
 ## What it does
 
 Adds a **structured job search provider** via the [JobsPipe](https://jobspipe.dev)
-API — live postings from 30+ ATS and job-board sources (Workday, Greenhouse,
+API — live postings from 60+ ATS and job-board sources (Workday, Greenhouse,
 Lever, Ashby, Workable, SmartRecruiters, iCIMS, JazzHR, Teamtailor and more),
 deduplicated into a single schema.
 

@@ -13,7 +13,7 @@ license: MIT
 ## What it does
 
 Adds a `provider` hook that queries the [JobsPipe](https://jobspipe.dev) API —
-live postings from 30+ ATS and job-board sources (Workday, Greenhouse, Lever,
+live postings from 60+ ATS and job-board sources (Workday, Greenhouse, Lever,
 Ashby, Workable, SmartRecruiters, iCIMS, JazzHR, Teamtailor and more),
 **deduplicated into one schema**, so a role cross-posted to four boards arrives
 once instead of four times. Results are structured, so downstream CV evaluation
