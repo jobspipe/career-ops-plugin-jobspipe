@@ -1,7 +1,7 @@
 // @ts-check
 // career-ops-plugin-jobspipe — normalized job data via the JobsPipe API.
 //
-// JobsPipe returns postings from 30+ ATS and job-board sources (Workday,
+// JobsPipe returns postings from 60+ ATS and job-board sources (Workday,
 // Greenhouse, Lever, Ashby, Workable, SmartRecruiters, iCIMS, JazzHR,
 // Teamtailor and more) deduplicated into one schema, so the same role that
 // appears on four boards arrives once. Results are structured — parsed salary
